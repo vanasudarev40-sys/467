@@ -1,0 +1,23 @@
+[
+  {
+    "user_id": 8133757512,
+    "items": [
+      1
+    ]
+  },
+  {
+    "user_id": 5240806878,
+    "items": [
+      {
+        "product_id": 5,
+        "qty": 1,
+        "price": 0
+      },
+      {
+        "product_id": 1,
+        "qty": 1,
+        "price": 1
+      }
+    ]
+  }
+]
